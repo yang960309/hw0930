@@ -6,6 +6,7 @@
 
 [javascript](#javascript)
 
+
 ## markdown快速提要
 
 - 清單和有號清單
@@ -23,12 +24,14 @@
 
 - 超連結
 
-  符號`[讀者看的label]
+  符號`[讀者看的label](網址)`中括號裡面是給讀者看提示，小括號裡面是網址
 
 - 醒目提示
 
   反頓號 `` ` ``放在兩邊 
 - 程式碼
+
+   第一行三個反頓號(如果加上程式語言名稱，則是按照程式語言來打色)最後一行 也是三個反頓號，之間可以寫程式
 
 - 跳脫字元 escape
 
@@ -42,6 +45,8 @@
   print('hello')
   print('world')
   ```
+
   ## javascript
   ```javascript
   console.iog('hello')
+  ```
